@@ -19,9 +19,17 @@ My technical blog [Rambling on Graphs](https://minorfree.github.io) is up. <br>
 
 <br> Check out our FOCS 2022 workshop "[Advances on Metric Embeddings](https://hackmd.io/@3S70qBUwTR6_CErLY2dm4A/SJfp46KGi)" I co-organize with [Arnold Filtser](https://arnold.filtser.com).
 
-## News
+## The L1 Embedding Conjecture News
+
+On Oct 07, OpenAI posted a solution of the L1 embedding conjecture. I have been trying to understand and simplify the proof. The details of my progress was posted [here](https://minorfree.github.io/OpenAIDump/). Latest news:
+
+-   **[Dec 02 2026]**  I have obtained a proof that I consider as simple as one can get with the current technology. I will be working on writing it up. I estimate the writing will take 80+ hours to integrate what I learned from this proof into the literature on planar metrics. I will not post the simplified (yet sloppy) AI proof online. But if you are still interested in seeing the simplified AI slop, send me an email.
+
+## Other News
 
 I will be updating both good news, bad news and all kinds of news. 
+
+- **[Nov 2026]** Three papers uploaded to arxiv: [separator theorem for induced minor free graphs](https://arxiv.org/abs/2611.11513), and [embedding of planar graphs into small treewidth graphs](https://arxiv.org/abs/2611.31072)
 
 - **[Nov 2026]** Three papers uploaded to arxiv: [metric planarity testing](https://arxiv.org/abs/2610.15682), [AST conjecture](https://arxiv.org/abs/2611.00663), and [linear time separator algorithms](https://arxiv.org/abs/2611.05756).
 
@@ -40,8 +48,6 @@ I will be updating both good news, bad news and all kinds of news.
 - **[April 2026]** One paper accepted to [ICALP26](https://icalppodcspaa2026.cs.rhul.ac.uk/icalp/), another paper uploaded to [Arxiv](https://arxiv.org/abs/2604.11318).
 
 - **[April 2026]** Three new papers uploaded to Arxiv: [here](https://arxiv.org/abs/2603.28100v1), [here](https://arxiv.org/abs/2603.28265v1) and [here](https://arxiv.org/abs/2603.21790).   
-
-- **[March 2026]** I will serve as an Associate Editor of [TCS Journal](https://www.sciencedirect.com/journal/theoretical-computer-science/about/editorial-board).
 
 
  
