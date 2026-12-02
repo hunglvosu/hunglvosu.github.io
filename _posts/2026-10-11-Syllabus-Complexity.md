@@ -57,30 +57,30 @@ permalink: /posts/2026/10/Syllabus-Complexity/
 
 | Date            | Topics                                          | Readings                                                     |
 | --------------- | ----------------------------------------------- | ------------------------------------------------------------ |
-| 03 Sep         | Turing Machine              | AB Chapter 1, Viola Chapter 1 |
-| 05 Sep         | Turing Machine (Cont.)           | AB Chapter 1, Viola Chapter 1  |
-| 10 Sep         |    P,NP,Co-NP, NPC,EXP,NEXP                       | AB Chapter 2 |
-| 15 Sep         | P,NP,Co-NP, NPC,EXP,NEXP (Cont.)                 |  AB Chapter 2 |
-| 17 Sep         | Diagonalization                           | AB Chapter 3|
-| 22 Sep         | Diagonalization  (Cont.)                                        | AB Chapter 3 |
-| 24 Sep         | Space Complexity                         | AB Chapter 4|
-| 29 Sep         | Space Complexity (Cont.)                                | AB Chapter 4|
-| 01 Oct         | Polynomial Hierarchy               | AB Chapter 5|
-| 06 Oct          | Polynomial Hierarchy (Cont.)     | AB Chapter 5|
-| 08 Oct          | Nonuniform Computation                                    | AB Chapter 6                                 |
-| 15 Oct          | Nonuniform Computation (Cont.)                | AB Chapter 6|
-| 20 Oct          | Randomization                | AB Chapter 7|
-| 22 Oct          | Randomization (Cont.)                                 | AB Chapter 7|
-| 27 Oct          | Midterm Exam                   | Covering up to randomization |
-| 29 Oct          | IP vs PSPACE                        | AB Chapter 8 |
-| 03 Nov          | IP vs PSPACE (Cont.)                        | AB Chapter 8 |
-| 05 Nov          | PCP              | AB Chapter 18|
-| 10 Nov          | Inapproximability                                    | AB Chapter 18 |
-| 12  Nov          | Cryto and Pseudorandomness                                      | AB Chapter 10 |
-| 17 Nov          | Cryto and Pseudorandomness (Cont.)                                    | AB Chapter 10             |
-| 19 Nov          | Cryto and Pseudorandomness (Cont.)                          |AB Chapter 10   |
-| 24 Nov          | Fine-grained Complexity                          | Canvas |                                               |
-| 01 Dec          | Fine-grained Complexity (Cont.)                            | Canvas |
+| 03 Feb         | Turing Machine              | AB Chapter 1, Viola Chapter 1 |
+| 08 Feb         | Turing Machine (Cont.)           | AB Chapter 1, Viola Chapter 1  |
+| 10 Feb         |    P,NP,Co-NP, NPC,EXP,NEXP                       | AB Chapter 2 |
+| 17 Feb         | P,NP,Co-NP, NPC,EXP,NEXP (Cont.)                 |  AB Chapter 2 |
+| 22 Feb         | Diagonalization                           | AB Chapter 3|
+| 24 Feb         | Diagonalization  (Cont.)                                        | AB Chapter 3 |
+| 01 Mar         | Space Complexity                         | AB Chapter 4|
+| 03 Mar         | Space Complexity (Cont.)                                | AB Chapter 4|
+| 08 Mar         | Polynomial Hierarchy               | AB Chapter 5|
+| 10 Mar          | Polynomial Hierarchy (Cont.)     | AB Chapter 5|
+| 22 Mar          | Nonuniform Computation                                    | AB Chapter 6                                 |
+| 24 Mar          | Nonuniform Computation (Cont.)                | AB Chapter 6|
+| 29 Mar          | Randomization                | AB Chapter 7|
+| 31 Mar          | Randomization (Cont.)                                 | AB Chapter 7|
+| 05 Apr          | Midterm Exam                   | Covering up to randomization |
+| 07 Apr          | IP vs PSPACE                        | AB Chapter 8 |
+| 12 Apr          | IP vs PSPACE (Cont.)                        | AB Chapter 8 |
+| 21 Apr          | PCP              | AB Chapter 18|
+| 26 Apr          | Inapproximability                                    | AB Chapter 18 |
+| 28  Apr          | Cryto and Pseudorandomness                                      | AB Chapter 10 |
+| 03 May          | Cryto and Pseudorandomness (Cont.)                                    | AB Chapter 10             |
+| 05 May          | Cryto and Pseudorandomness (Cont.)                          |AB Chapter 10   |
+| 10 May          | Fine-grained Complexity                          | Canvas |                                               |
+| 12 May          | Fine-grained Complexity (Cont.)                            | Canvas |
 | 03 Dec          | Fine-grained Complexity (Cont.)                       | Canvas |
 | 08 Dec          | Fine-grained Complexity (Cont.)                                         |                                       Canvas                       |
 | TBA Dec | Final exam from TBA-TBA at classroom | Covering everything                                          |
