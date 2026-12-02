@@ -4,7 +4,7 @@ date: 2026-10-11
 permalink: /posts/2026/10/Syllabus-Complexity/
 ---
 
-<span style="color:red">Last Updated: Oct 11 2026</span>.
+<span style="color:red">Last Updated: Dec 02 2026</span>.
 
 **Credit Hours:** 3
 
@@ -74,15 +74,15 @@ permalink: /posts/2026/10/Syllabus-Complexity/
 | 05 Apr          | Midterm Exam                   | Covering up to randomization |
 | 07 Apr          | IP vs PSPACE                        | AB Chapter 8 |
 | 12 Apr          | IP vs PSPACE (Cont.)                        | AB Chapter 8 |
-| 21 Apr          | PCP              | AB Chapter 18|
-| 26 Apr          | Inapproximability                                    | AB Chapter 18 |
-| 28  Apr          | Cryto and Pseudorandomness                                      | AB Chapter 10 |
-| 03 May          | Cryto and Pseudorandomness (Cont.)                                    | AB Chapter 10             |
-| 05 May          | Cryto and Pseudorandomness (Cont.)                          |AB Chapter 10   |
-| 10 May          | Fine-grained Complexity                          | Canvas |                                               |
-| 12 May          | Fine-grained Complexity (Cont.)                            | Canvas |
-| 03 Dec          | Fine-grained Complexity (Cont.)                       | Canvas |
-| 08 Dec          | Fine-grained Complexity (Cont.)                                         |                                       Canvas                       |
+| 14 Apr          | PCP              | AB Chapter 18|
+| 20 Apr          | Inapproximability                                    | AB Chapter 18 |
+| 21  Apr          | Cryto and Pseudorandomness                                      | AB Chapter 10 |
+| 26 May          | Cryto and Pseudorandomness (Cont.)                                    | AB Chapter 10             |
+| 28 May          | Cryto and Pseudorandomness (Cont.)                          |AB Chapter 10   |
+| 03 May          | Fine-grained Complexity                          | Canvas |                                               |
+| 05 May          | Fine-grained Complexity (Cont.)                            | Canvas |
+| 10 Dec          | Fine-grained Complexity (Cont.)                       | Canvas |
+| 12 Dec          | Fine-grained Complexity (Cont.)                                         |                                       Canvas                       |
 | TBA Dec | Final exam from TBA-TBA at classroom | Covering everything                                          |
 
 
