@@ -81,9 +81,9 @@ permalink: /posts/2026/10/Syllabus-Complexity/
 | 28 May          | Cryto and Pseudorandomness (Cont.)                          |AB Chapter 10   |
 | 03 May          | Fine-grained Complexity                          | Canvas |                                               |
 | 05 May          | Fine-grained Complexity (Cont.)                            | Canvas |
-| 10 Dec          | Fine-grained Complexity (Cont.)                       | Canvas |
-| 12 Dec          | Fine-grained Complexity (Cont.)                                         |                                       Canvas                       |
-| TBA Dec | Final exam from TBA-TBA at classroom | Covering everything                                          |
+| 10 May          | Fine-grained Complexity (Cont.)                       | Canvas |
+| 12 May          | Fine-grained Complexity (Cont.)                                         |                                       Canvas                       |
+| TBA May | Final exam from TBA-TBA at classroom | Covering everything                                          |
 
 
 
