@@ -1,10 +1,10 @@
 ---
-title: 'CMPSCI 611 : Advanced Algorithms'
+title: 'CMPSCI 611 : Advanced Algorithms (Online)'
 date: 2026-10-11
 permalink: /posts/2026/10/Syllabus-Algs/
 ---
 
-<span style="color:red">Last Updated: Oct 11  2026</span>.
+<span style="color:red">Last Updated: Dec 13  2026</span>.
 
 **Credit Hours:** 3
 
@@ -61,8 +61,8 @@ permalink: /posts/2026/10/Syllabus-Algs/
 | 04 Feb         | Closest Pair, Matrix Multiplication             | [DPV's chapter 2](https://people.eecs.berkeley.edu/~vazirani/algorithms/chap2.pdf) |
 | 09 Feb         | Problem Solving Session                          | |
 | 11 Feb         | Intro Greedy, Job Scheduling                    | [Erickson's note on geedy algs](http://jeffe.cs.illinois.edu/teaching/algorithms/book/04-greedy.pdf) |
-| 18 Feb         | Minimum Spanning Tree                           | [Erickson's note on MST](http://jeffe.cs.illinois.edu/teaching/algorithms/book/07-mst.pdf) |
-| 19 Feb         | Matroid                                         | [Erickson's note on matroid](http://jeffe.cs.illinois.edu/teaching/algorithms/notes/E-matroids.pdf) |
+| 16 Feb         | Minimum Spanning Tree                           | [Erickson's note on MST](http://jeffe.cs.illinois.edu/teaching/algorithms/book/07-mst.pdf) |
+| 18 Feb         | Matroid                                         | [Erickson's note on matroid](http://jeffe.cs.illinois.edu/teaching/algorithms/notes/E-matroids.pdf) |
 | 23 Feb         | Subset Sum, Optimal BST                         | [Erickson's note on DP](http://jeffe.cs.illinois.edu/teaching/algorithms/book/03-dynprog.pdf) |
 | 25 Feb         | SSSP and TSP                                 | [Erickson's note on SSSP](http://jeffe.cs.illinois.edu/teaching/algorithms/book/08-sssp.pdf) and [APSP](http://jeffe.cs.illinois.edu/teaching/algorithms/book/09-apsp.pdf) |
 | 02 Mar         | Problem Solving Session                | |
@@ -80,7 +80,7 @@ permalink: /posts/2026/10/Syllabus-Algs/
 | 22 Apr          | Midterm 2                                       | Covering Randomized Algorithms, Maxflow, and LP              |
 | 24 Apr          | NP-complete Problems                            | [Erickson's note on NP-hardness](http://jeffe.cs.illinois.edu/teaching/algorithms/book/12-nphard.pdf) |
 | 27 Apr          | Vertex Cover,Set Cover                          | [Erickson's note on approximation algorithms](http://jeffe.cs.illinois.edu/teaching/algorithms/notes/J-approx.pdf) |                                               |
-| 09 Apr          | TSP                               | [Erickson's note on approximation algorithms](http://jeffe.cs.illinois.edu/teaching/algorithms/notes/J-approx.pdf) |
+| 29 Apr          | TSP                               | [Erickson's note on approximation algorithms](http://jeffe.cs.illinois.edu/teaching/algorithms/notes/J-approx.pdf) |
 | 04 May          | Problem Solving Session                         |  |
 | 06 May          | Review                                          |                                                              |
 | TBA | Final exam from TBA at classroom | Covering everything                                          |
